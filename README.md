@@ -1,54 +1,35 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="900" alt="Asadbek (zadengi07) — Full-Stack Software Engineer and Software Engineering student"/>
+  <img width="900" src="./assets/profile-banner.svg" alt="ASADBEK — фуллстек-разработчик, zadengi07. Код, реальные проекты, DevCore."/>
 </p>
+
+## Здарова, я Асадбек!
+
+Учусь на программного инженера, но не жду диплома, чтобы делать реальные проекты. Пилю фронт, бэк и мобилки, разбираюсь в технологиях и двигаю свои идеи до рабочего продукта.
+
+Сейчас основной движ — **DevCore**.
+
+## Мой стек
 
 <p align="center">
-  <a href="#about">About</a> &nbsp;·&nbsp;
-  <a href="#tech-stack">Tech Stack</a> &nbsp;·&nbsp;
-  <a href="#featured-project">DevCore</a> &nbsp;·&nbsp;
-  <a href="#development-focus">Focus</a>
+  <img width="900" src="./assets/tech-stack.svg" alt="JavaScript, Python, React, Vite, Tailwind CSS, Node.js, FastAPI, PostgreSQL, React Native, Expo, Git, GitHub"/>
 </p>
 
-## About
+Ещё работаю с **HTML, CSS, REST API и Heroku**.
 
-I'm a Software Engineering student from Uzbekistan, building practical full-stack applications for web and mobile. I enjoy turning ideas into working products, connecting user interfaces with reliable APIs, and improving software through testing and iteration.
-
-I'm currently developing **DevCore**, an educational technology project, while deepening my engineering skills.
-
-## Tech Stack
-
-| Area | Technologies |
-| :--- | :--- |
-| **Frontend** | JavaScript · React · Vite · Tailwind CSS · HTML · CSS |
-| **Backend** | Python · FastAPI · Node.js · REST APIs |
-| **Mobile** | React Native · Expo |
-| **Database** | PostgreSQL |
-| **Tools & deployment** | Git · GitHub · Heroku |
-
-## Featured Project
+## Что сейчас двигаю
 
 <p align="center">
-  <img src="./assets/devcore-card.svg" width="900" alt="DevCore — educational technology project"/>
+  <img width="900" src="./assets/devcore-card.svg" alt="DevCore — цифровая платформа для учёбы, веб, мобильное приложение и бэкенд"/>
 </p>
 
-**DevCore** is an educational technology project I am actively developing, with a focus on practical digital experiences for education.
+**DevCore** — мой проект в сфере образования. Собираю веб и мобильное приложение, работаю над серверной частью и постепенно довожу всё до рабочего состояния.
 
-My work spans web and mobile applications, backend services, testing, and continuous product improvement.
-
-Private source code and repository details are not shared in this profile.
-
-## Development Focus
-
-- Designing accessible, responsive interfaces.
-- Building maintainable backend services and APIs.
-- Developing reliable web and mobile experiences.
-- Improving software quality, security, and testing.
-- Learning continuously through real-world projects.
+Без лишнего шума: код, тесты, новые фичи, улучшения. Закрытые исходники остаются закрытыми.
 
 ---
 
 <p align="center">
-  <a href="https://khujaboevv.me/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://github.com/zadengi07">GitHub · @zadengi07</a>
-  &nbsp;·&nbsp; Uzbekistan
+  <a href="https://khujaboevv.me/">Мой сайт</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/zadengi07">GitHub</a>
 </p>
