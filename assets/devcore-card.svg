@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="166" viewBox="0 0 900 166" role="img" aria-labelledby="title desc">
+  <title id="title">DevCore</title><desc id="desc">Educational technology project covering web, mobile and backend development.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#152337"/></linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#39D9C9"/><stop offset="1" stop-color="#76A9FF"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="898" height="164" rx="15" fill="url(#bg)" stroke="#26394F" stroke-width="2"/>
+  <rect x="26" y="30" width="106" height="106" rx="20" fill="#17293D" stroke="#3A596D"/>
+  <g fill="none" stroke="url(#badge)" stroke-width="5" stroke-linejoin="round">
+    <path d="M79 48 111 66 111 102 79 120 47 102 47 66Z"/>
+    <path d="m47 66 32 19 32-19 M79 85v35"/>
+  </g>
+  <text x="154" y="77" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="45" font-weight="750" letter-spacing="-1" fill="#F0F6FC">DevCore</text>
+  <text x="156" y="111" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="21" fill="#A7B8CC">Educational technology · Web · Mobile · Backend</text>
+  <path d="M771 49H863 M803 83H863 M835 117H863" stroke="#76A9FF" stroke-width="3" stroke-linecap="round" stroke-opacity=".4"/>
+  <circle cx="771" cy="49" r="5" fill="#39D9C9"/><circle cx="803" cy="83" r="5" fill="#39D9C9"/><circle cx="835" cy="117" r="5" fill="#39D9C9"/>
+</svg>
