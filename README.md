@@ -1,16 +1,53 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/profile-banner.svg" width="900" alt="Asadbek (zadengi07) — Full-Stack Software Engineer and Software Engineering student"/>
+</p>
 
-<!--
-**zadengi07/zadengi07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="#about">About</a> &nbsp;·&nbsp;
+  <a href="#tech-stack">Tech Stack</a> &nbsp;·&nbsp;
+  <a href="#featured-project">DevCore</a> &nbsp;·&nbsp;
+  <a href="#development-focus">Focus</a>
+</p>
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Software Engineering student from Uzbekistan, building practical full-stack applications for web and mobile. I enjoy turning ideas into working products, connecting user interfaces with reliable APIs, and improving software through testing and iteration.
+
+I'm currently developing **DevCore**, an educational technology project, while deepening my engineering skills.
+
+## Tech Stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Frontend** | JavaScript · React · Vite · Tailwind CSS · HTML · CSS |
+| **Backend** | Python · FastAPI · Node.js · REST APIs |
+| **Mobile** | React Native · Expo |
+| **Database** | PostgreSQL |
+| **Tools & deployment** | Git · GitHub · Heroku |
+
+## Featured Project
+
+<p align="center">
+  <img src="./assets/devcore-card.svg" width="900" alt="DevCore — educational technology project"/>
+</p>
+
+**DevCore** is an educational technology project I am actively developing, with a focus on practical digital experiences for education.
+
+My work spans web and mobile applications, backend services, testing, and continuous product improvement.
+
+Project implementation and repository access remain private.
+
+## Development Focus
+
+- Designing accessible, responsive interfaces.
+- Building maintainable backend services and APIs.
+- Developing reliable web and mobile experiences.
+- Improving software quality, security, and testing.
+- Learning continuously through real-world projects.
+
+---
+
+<p align="center">
+  <a href="https://github.com/zadengi07">GitHub · @zadengi07</a>
+  &nbsp;·&nbsp; Uzbekistan
+</p>
