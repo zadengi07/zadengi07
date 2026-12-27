@@ -35,7 +35,7 @@ I'm currently developing **DevCore**, an educational technology project, while d
 
 My work spans web and mobile applications, backend services, testing, and continuous product improvement.
 
-Project implementation and repository access remain private.
+Private source code and repository details are not shared in this profile.
 
 ## Development Focus
 
@@ -48,6 +48,7 @@ Project implementation and repository access remain private.
 ---
 
 <p align="center">
+  <a href="https://khujaboevv.me/">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://github.com/zadengi07">GitHub · @zadengi07</a>
   &nbsp;·&nbsp; Uzbekistan
 </p>
